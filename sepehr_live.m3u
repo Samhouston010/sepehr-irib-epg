@@ -267,6 +267,9 @@ https://sepehr-proxy.samhoustonbot.workers.dev/bazi
 #EXTINF:-1 group-title="📡 سپهر" tvg-id="motem" tvg-logo="https://lb-cdn.sepehrtv.ir/img/channel/logo/motem.png",متم
 https://sepehr-proxy.samhoustonbot.workers.dev/motem
 
+#EXTINF:-1 group-title="📡 سپهر" tvg-id="eco2026tehran" tvg-logo="https://lb-cdn.sepehrtv.ir/img/channel/logo/eco.png",اکو 2026 تهران
+https://sepehr-proxy.samhoustonbot.workers.dev/eco2026tehran
+
 #EXTINF:-1 group-title="📡 سپهر" tvg-id="TehranUniversity" tvg-logo="https://lb-cdn.sepehrtv.ir/img/channel/tehranuni.png",دانشگاه تهران
 https://sepehr-proxy.samhoustonbot.workers.dev/TehranUniversity
 
